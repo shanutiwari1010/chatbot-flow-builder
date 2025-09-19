@@ -1,36 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BiteSpeed Frontend Task: Chatbot Flow Builder
 
-## Getting Started
+A React-based visual flow builder for creating chatbot conversation flows with drag-and-drop functionality.
 
-First, run the development server:
+## 🌟 Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This project implements a chatbot flow builder that allows users to create conversational flows by connecting multiple message nodes together. Built with Next.js and React Flow, it provides an intuitive visual interface for designing chatbot conversation logic.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 🔗 Flow Building
+- **Visual Node Connection**: Connect nodes with edges to define conversation flow
+- **Drag & Drop Interface**: Easy-to-use interface for building flows
+- **Real-time Validation**: Instant feedback on flow structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 📝 Text Nodes
+- **Multiple Text Messages**: Support for multiple text nodes in a single flow
+- **Editable Content**: Modify text content through the settings panel
+- **Extensible Design**: Architecture ready for additional node types
 
-## Learn More
+### 🎛️ Nodes Panel
+- **Node Library**: Central repository of available node types
+- **Drag & Drop**: Add nodes to the canvas by dragging from the panel
+- **Extensible Architecture**: Designed to easily accommodate new node types
 
-To learn more about Next.js, take a look at the following resources:
+### 🔌 Connection System
+- **Source Handles**: Each node can have outgoing connections
+  - ⚠️ **Limitation**: Only one edge per source handle
+- **Target Handles**: Each node can receive incoming connections
+  - ✅ **Flexibility**: Multiple edges can connect to one target handle
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### ⚙️ Settings Panel
+- **Dynamic Interface**: Replaces nodes panel when a node is selected
+- **Text Editing**: Dedicated text field for editing selected node content
+- **Context-Sensitive**: Shows relevant options based on selected node type
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 💾 Save Functionality
+- **Flow Validation**: Comprehensive validation before saving
+- **Error Detection**: Identifies invalid flow configurations
+- **Save Condition**: Shows error if multiple nodes exist with empty target handles
 
-## Deploy on Vercel
+## 🛠️ Technology Stack
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Next.js**: Frontend framework
+- **React Flow**: Flow builder library
+- **TypeScript**: Programming language
+- **Tailwind CSS**: Styling and layout
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📋 Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn package manager
+
+## 🚀 Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd chatbot-flow-builder
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm start
+   # or
+   yarn start
+   ```
+
+4. **Open your browser**
+   Navigate to `http://localhost:3000`
+
+## ✅ Usage
+
+1. **Drag a Text Node** from the Nodes Panel to the canvas.
+2. **Connect nodes** using edges via source and target handles.
+3. **Click a node** to edit its text in the Settings Panel.
+4. **Press Save** to validate and save the chatbot flow.
+
+## 🧩 Future Improvements
+
+- Support for additional node types (e.g., Image Node, Button Node)
+- Export/Import flow as JSON
+- Better validation rules for chatbot flows
+- Undo/Redo functionality
+
+---
+
+Built with ❤️ for BiteSpeed Frontend Task
